@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Model weights and cache
+.cache/
+models/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Dataset and images
+dataset/
+*.jpg
+*.jpeg# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Model weights and cache
+.cache/
+models/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Dataset and images
+dataset/
+*.jpg
+*.jpeg
+*.png
+
+# Environment and editor
+.env
+.vscode/
+.DS_Store
+Thumbs.db
+*.png
+
+# Environment and editor
+.env
+.vscode/
+.DS_Store
+Thumbs.db
